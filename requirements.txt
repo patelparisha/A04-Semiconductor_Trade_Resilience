@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+networkx
+squarify
+pycountry-convert
+prophet
+openpyxl
